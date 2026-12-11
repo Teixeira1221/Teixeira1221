@@ -76,3 +76,5 @@
 <p align="center">
   💬 Have a repetitive task that eats your team's time? <a href="mailto:gabrielduteixeira062008@gmail.com"><b>Let's talk.</b></a>
 </p>
+
+<!-- profile README: github.com/Teixeira1221 -->
