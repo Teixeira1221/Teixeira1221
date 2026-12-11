@@ -38,7 +38,7 @@
 | [**uptime-pulse**](https://github.com/Teixeira1221/uptime-pulse) | Website monitoring with SSL checks, alerts and a [live status page](https://teixeira1221.github.io/uptime-pulse/). | Python · asyncio · GitHub Pages |
 | [**scrapekit**](https://github.com/Teixeira1221/scrapekit) | Config-driven scraper: a short YAML file becomes clean Excel, CSV or JSON. Handles pagination, robots.txt and retries. | Python · BeautifulSoup · openpyxl |
 | [**FINAL POINT**](https://github.com/Teixeira1221/Final-Point) | Original 2D pixel-art action-adventure game. Final project, **graded 20/20**. [Website](https://teixeira1221.github.io/Final-Point/) | Godot 4 · GDScript |
-| [**ad-management**](https://github.com/Teixeira1221/ad-management) | Portal where advertisers submit campaigns and creatives for review, with a status workflow, PDF/ZIP export and notifications. | PHP · Yii2 · MySQL |
+| [**ad-management**](https://github.com/Teixeira1221/ad-management) | Built during my internship: a portal where advertisers submit campaigns and creatives for review, with a status workflow, PDF/ZIP export and notifications. | PHP · Yii2 · MySQL |
 | [**developer-portfolio**](https://github.com/Teixeira1221/developer-portfolio) | My portfolio site, deployed automatically with GitHub Actions. | React · Vite |
 
 ### 🛠️ Tech stack
