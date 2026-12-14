@@ -34,6 +34,8 @@
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**leadflow**](https://github.com/Teixeira1221/leadflow) | Captures website contact forms, saves every lead, alerts the team on Telegram/Discord/email and auto-replies to the customer (PT/EN). | Python · Flask · SQLite |
+| [**docflow**](https://github.com/Teixeira1221/docflow) | Turns an Excel sheet into branded PDF quotes and pro-forma invoices, emails each client once and builds a monthly summary. | Python · reportlab · openpyxl |
 | [**price-watch**](https://github.com/Teixeira1221/price-watch) | Tracks prices on any online shop and alerts on Telegram/Discord when they drop. Runs daily on GitHub Actions. | Python · SQLite · GitHub Actions |
 | [**uptime-pulse**](https://github.com/Teixeira1221/uptime-pulse) | Website monitoring with SSL checks, alerts and a [live status page](https://teixeira1221.github.io/uptime-pulse/). | Python · asyncio · GitHub Pages |
 | [**scrapekit**](https://github.com/Teixeira1221/scrapekit) | Config-driven scraper: a short YAML file becomes clean Excel, CSV or JSON. Handles pagination, robots.txt and retries. | Python · BeautifulSoup · openpyxl |
